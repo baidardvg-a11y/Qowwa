@@ -6,6 +6,8 @@
     <meta name="theme-color" content="#0D0D0F">
     <title>قوة | QOWWA — رفيقك الرياضي الذكي</title>
 
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%20100'%3E%3Cdefs%3E%3ClinearGradient%20id='g'%20x1='10'%20y1='8'%20x2='90'%20y2='92'%20gradientUnits='userSpaceOnUse'%3E%3Cstop%20offset='0'%20stop-color='%23F7DE96'/%3E%3Cstop%20offset='.5'%20stop-color='%23D4AF37'/%3E%3Cstop%20offset='1'%20stop-color='%239E7208'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpolygon%20points='50,5%2091,27.5%2091,72.5%2050,95%209,72.5%209,27.5'%20fill='%2316161A'%20stroke='url(%23g)'%20stroke-width='5'/%3E%3Ctext%20x='50'%20y='64'%20text-anchor='middle'%20font-family='Cairo,Tahoma,sans-serif'%20font-size='50'%20font-weight='900'%20fill='url(%23g)'%3E%D9%82%3C/text%3E%3C/svg%3E">
+
     <!-- خطوط جوجل العربية (Cairo & Tajawal) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -157,21 +159,27 @@
 
     <!-- الشعار السداسي الذهبي القابل لإعادة الاستخدام (SVG Template Helper) -->
     <template id="qowwa-hex-logo">
-        <svg viewBox="0 0 100 100" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <svg viewBox="0 0 100 100" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="قوة">
             <defs>
                 <linearGradient id="qGoldGrad" x1="10" y1="8" x2="90" y2="92" gradientUnits="userSpaceOnUse">
-                    <stop offset="0%" stop-color="#F3D27A"/>
-                    <stop offset="50%" stop-color="#D4AF37"/>
+                    <stop offset="0%" stop-color="#F7DE96"/>
+                    <stop offset="45%" stop-color="#D4AF37"/>
                     <stop offset="100%" stop-color="#9E7208"/>
                 </linearGradient>
+                <radialGradient id="qLogoBg" cx="50" cy="42" r="52" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#25232B"/>
+                    <stop offset="100%" stop-color="#0D0D0F"/>
+                </radialGradient>
             </defs>
             <!-- سداسي خارجي -->
-            <polygon points="50,5 91,27.5 91,72.5 50,95 9,72.5 9,27.5" stroke="url(#qGoldGrad)" stroke-width="4" fill="#141318"/>
+            <polygon points="50,5 91,27.5 91,72.5 50,95 9,72.5 9,27.5" stroke="url(#qGoldGrad)" stroke-width="4" stroke-linejoin="round" fill="url(#qLogoBg)"/>
             <!-- سداسي داخلي رفيع -->
-            <polygon points="50,13 84,32 84,68 50,87 16,68 16,32" stroke="url(#qGoldGrad)" stroke-width="1.5" stroke-opacity="0.55"/>
-            <!-- أسهم تصاعدية للأعلى -->
-            <path d="M35 54L50 39L65 54" stroke="url(#qGoldGrad)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M38 67L50 55L62 67" stroke="url(#qGoldGrad)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <polygon points="50,13 84,32 84,68 50,87 16,68 16,32" stroke="url(#qGoldGrad)" stroke-width="1.2" stroke-opacity="0.6"/>
+            <!-- حرف القاف -->
+            <text x="50" y="62" text-anchor="middle" font-family="Cairo, Tajawal, 'Noto Naskh Arabic', Tahoma, sans-serif" font-size="46" font-weight="900" fill="url(#qGoldGrad)">ق</text>
+            <!-- جواهر ذهبية على القمة والقاعدة -->
+            <path d="M50 1.5L54 5L50 8.5L46 5Z" fill="url(#qGoldGrad)" stroke="#0D0D0F" stroke-width="1"/>
+            <path d="M50 91.5L54 95L50 98.5L46 95Z" fill="url(#qGoldGrad)" stroke="#0D0D0F" stroke-width="1"/>
         </svg>
     </template>
 
